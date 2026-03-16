@@ -1,0 +1,8 @@
+id = "washed-out"
+name = "Washed out"
+version = "0.0.1"
+schema_version = 1
+authors = ["Gabbinetto"]
+description = "Theme inspired by Quasi Monochrome. Made to be as easy on the eyes, yet not so monochrome."
+repository = "https://github.com/Gabbinetto/zed-washed-out-theme"
+
